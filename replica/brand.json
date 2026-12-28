@@ -1,0 +1,5 @@
+{
+  "avoid": ["PR-CY", "PRCY", "Анализ Сайта"],
+  "domains": ["pr-cy.ru", "pr-cy.io", "a.pr-cy.ru"],
+  "colors": []
+}
